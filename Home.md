@@ -1,4 +1,4 @@
-Welcome to the 7376212CB115-1CREDIT wiki!
+Welcome to the 7376212CB115-Golang-1CREDIT wiki!
 
 1) In very first i have  download go and install it.Install the go extension in VS CODE.
   
