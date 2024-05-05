@@ -8,4 +8,7 @@ Welcome to the 7376212CB115-1CREDIT wiki!
 5)After that we create a microservices and run and display the browser
 6)open docker desktop and command prompt
    i)C:\Users\HP>docker version
+7)find image repository and container the image using below  command
+   i)   docker images
+   ii)  docker ps
 
