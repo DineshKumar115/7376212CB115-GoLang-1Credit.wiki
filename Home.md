@@ -8,6 +8,9 @@ Welcome to the 7376212CB115-1CREDIT wiki!
 2)After that i will install docker desktop and login  with own mail id.
 ![Screenshot 2024-05-04 210107](https://github.com/DineshKumar115/7376212CB115-1CREDIT/assets/149301128/380fa0cb-0516-4b31-95dc-84eb13130606)
 ![Screenshot 2024-05-05 140735](https://github.com/DineshKumar115/7376212CB115-1CREDIT/assets/149301128/dc6fb48c-a4c7-4e26-bccb-97263d3b164a)
+#the below are the  cmd commands to container the  the image
+![Screenshot 2024-05-05 160723](https://github.com/DineshKumar115/7376212CB115-GoLang-1Credit/assets/149301128/5ce4adbf-e721-46ea-8c27-966128f1e7ad)
+
 
 
 3)create main.go file and run the code get microservices.
