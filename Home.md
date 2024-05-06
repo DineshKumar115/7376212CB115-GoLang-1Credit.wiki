@@ -33,7 +33,7 @@ Welcome to the 7376212CB115-Golang-1CREDIT wiki!
    i)   docker images
    ii)  docker Ps
    iii) After that pull int image
-![Screenshot 2024-05-04 213601](https://github.com/DineshKumar115/7376212CB115-1CREDIT/assets/149301128/e9f35f0d-9801-4582-9fe6-93f669fef209)
+
 iv)container the image and using below command  to build the docker image   
 ![Screenshot 2024-05-05 145551](https://github.com/DineshKumar115/7376212CB115-1CREDIT/assets/149301128/2721853c-50f5-4d2a-a71c-315b2bdb5a53)
   #Here  you have  see the docker image and its size in the next step we have to minimize the  image size
